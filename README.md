@@ -43,16 +43,6 @@ Eu fiquei com a **programação** do site, ao lado do Gustavo Henrique:
 - Seções de serviços, portfólio de clientes, planos de preço e contato
 - Navegação com rolagem suave e animações de entrada com jQuery
 
-## 💭 O que eu faria diferente hoje
-
-Olhando para este código alguns anos depois, eu mudaria:
-
-- **Sem framework pesado:** trocaria o Bootstrap 3 e o jQuery por CSS moderno (Flexbox/Grid) e JavaScript puro (`IntersectionObserver` para as animações, `scroll-behavior: smooth` para a rolagem).
-- **Responsividade de verdade:** o banner tem largura fixa e estoura em telas pequenas. Hoje eu usaria imagens fluidas e pensaria primeiro no celular (*mobile-first*).
-- **HTML semântico e acessível:** usar `<header>`, `<section>` e `<footer>` em vez de `<div>` e `<center>`, colocar `alt` em todas as imagens e manter a hierarquia certa de títulos.
-- **Organização dos arquivos:** nomes sem espaços, remoção de arquivos e CSS que não são usados e imagens otimizadas.
-- **Botões funcionais:** os botões "Assinar" levariam para um formulário de contato de verdade.
-
 ## 👥 Equipe
 
 | Integrante | Função |
