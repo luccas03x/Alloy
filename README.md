@@ -19,11 +19,24 @@ A ideia era simular uma empresa de verdade, com missão, serviços, planos de pr
 
 - Sobre a empresa, missão, visão e valores
 - Serviços oferecidos
-- Sites criados pela empresa (os três clientes fictícios do projeto)
+- Portfólio com os sites criados pela empresa (Andrade 3 Park, ComClying e Gold Store)
 - Planos de preço
 - Contato
 
 > ⚠️ **Projeto de 2020, mantido como registro.** Foi um dos primeiros sites que eu fiz. O código foi preservado como estava na entrega do TCC para mostrar o ponto de partida da minha evolução.
+
+## 🗂️ Sites feitos pela Alloy
+
+Para mostrar os serviços da Alloy funcionando, o grupo também desenvolveu sites para clientes:
+
+| Site | Cliente | Código |
+|---|---|---|
+| **Andrade 3 Park** | Estacionamento | [Repositório](https://github.com/luccas03x/Andrade-3-Park) · [Site no ar](https://luccas03x.github.io/Andrade-3-Park/) |
+| **TV Clic Brasil** | Produtora audiovisual | [Repositório](https://github.com/luccas03x/TV-Clic-Brasil) · [Site no ar](https://luccas03x.github.io/TV-Clic-Brasil/) |
+| **ComClying** | Composteira | Perdido |
+| **Gold Store** | Loja de roupas | Perdido |
+
+O código do ComClying e da Gold Store se perdeu com o tempo. Deles, ficaram só os logos, que aparecem no portfólio do site da Alloy.
 
 ## 🛠️ Tecnologias
 
